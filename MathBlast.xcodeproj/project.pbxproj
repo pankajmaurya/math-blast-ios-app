@@ -1,0 +1,272 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA000001 /* MathBlastApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100001 /* MathBlastApp.swift */; };
+		AA000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100002 /* ContentView.swift */; };
+		AA000003 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100003 /* HomeView.swift */; };
+		AA000004 /* SessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100004 /* SessionView.swift */; };
+		AA000005 /* SummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100005 /* SummaryView.swift */; };
+		AA000006 /* MBProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100006 /* MBProgressView.swift */; };
+		AA000007 /* Question.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100007 /* Question.swift */; };
+		AA000008 /* SessionResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100008 /* SessionResult.swift */; };
+		AA000009 /* ProgressStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100009 /* ProgressStore.swift */; };
+		AA000010 /* JungleTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100010 /* JungleTheme.swift */; };
+		AA000011 /* JungleComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100011 /* JungleComponents.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA100001 /* MathBlastApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MathBlastApp.swift; sourceTree = "<group>"; };
+		AA100002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA100003 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		AA100004 /* SessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionView.swift; sourceTree = "<group>"; };
+		AA100005 /* SummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryView.swift; sourceTree = "<group>"; };
+		AA100006 /* MBProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MBProgressView.swift; sourceTree = "<group>"; };
+		AA100007 /* Question.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Question.swift; sourceTree = "<group>"; };
+		AA100008 /* SessionResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionResult.swift; sourceTree = "<group>"; };
+		AA100009 /* ProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressStore.swift; sourceTree = "<group>"; };
+		AA100010 /* JungleTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JungleTheme.swift; sourceTree = "<group>"; };
+		AA100011 /* JungleComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JungleComponents.swift; sourceTree = "<group>"; };
+		AA200001 /* MathBlast.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MathBlast.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA300001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA400001 = {
+			isa = PBXGroup;
+			children = (
+				AA400002 /* MathBlast */,
+				AA400010 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA400002 /* MathBlast */ = {
+			isa = PBXGroup;
+			children = (
+				AA100001 /* MathBlastApp.swift */,
+				AA400003 /* Models */,
+				AA400004 /* Views */,
+				AA400005 /* Components */,
+			);
+			path = MathBlast;
+			sourceTree = "<group>";
+		};
+		AA400003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA100007 /* Question.swift */,
+				AA100008 /* SessionResult.swift */,
+				AA100009 /* ProgressStore.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA400004 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA100002 /* ContentView.swift */,
+				AA100003 /* HomeView.swift */,
+				AA100004 /* SessionView.swift */,
+				AA100005 /* SummaryView.swift */,
+				AA100006 /* MBProgressView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA400005 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				AA100010 /* JungleTheme.swift */,
+				AA100011 /* JungleComponents.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		AA400010 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA200001 /* MathBlast.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA500001 /* MathBlast */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA700001 /* Build configuration list for PBXNativeTarget "MathBlast" */;
+			buildPhases = (
+				AA600001 /* Sources */,
+				AA300001 /* Frameworks */,
+				AA600002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MathBlast;
+			productName = MathBlast;
+			productReference = AA200001 /* MathBlast.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA800001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+			};
+			buildConfigurationList = AA700002 /* Build configuration list for PBXProject "MathBlast" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA400001;
+			productRefGroup = AA400010 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA500001 /* MathBlast */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA600002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA600001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000001 /* MathBlastApp.swift in Sources */,
+				AA000002 /* ContentView.swift in Sources */,
+				AA000003 /* HomeView.swift in Sources */,
+				AA000004 /* SessionView.swift in Sources */,
+				AA000005 /* SummaryView.swift in Sources */,
+				AA000006 /* MBProgressView.swift in Sources */,
+				AA000007 /* Question.swift in Sources */,
+				AA000008 /* SessionResult.swift in Sources */,
+				AA000009 /* ProgressStore.swift in Sources */,
+				AA000010 /* JungleTheme.swift in Sources */,
+				AA000011 /* JungleComponents.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA900001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3WNHPUJJK2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.MathBlast;
+				PRODUCT_NAME = MathBlast;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA900002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3WNHPUJJK2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.MathBlast;
+				PRODUCT_NAME = MathBlast;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AA900003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AA900004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA700001 /* Build configuration list for PBXNativeTarget "MathBlast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA900001 /* Debug */,
+				AA900002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA700002 /* Build configuration list for PBXProject "MathBlast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA900003 /* Debug */,
+				AA900004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA800001 /* Project object */;
+}
