@@ -53,33 +53,10 @@ struct SessionView: View {
 
             Spacer()
 
-            // Question card
+            // Question card — place value layout
             VStack(spacing: 6) {
-                ZStack {
-                    CardBackground()
-                    VStack(spacing: 6) {
-                        HStack {
-                            Text("🌿").font(.system(size: 28)).opacity(0.3)
-                            Spacer()
-                            Text("🌿").font(.system(size: 28)).opacity(0.3).scaleEffect(x: -1)
-                        }
-                        Text("\(q.a) + \(q.b)")
-                            .font(.custom("AvenirNext-Heavy", size: 48))
-                            .foregroundColor(Jungle.text)
-                        Text("What is the answer?")
-                            .font(.system(size: 13))
-                            .foregroundColor(Jungle.textMuted)
-                        HStack {
-                            Text("🌿").font(.system(size: 28)).opacity(0.3).scaleEffect(x: -1)
-                            Spacer()
-                            Text("🌿").font(.system(size: 28)).opacity(0.3)
-                        }
-                    }
-                    .padding(.horizontal, 16)
-                    .padding(.vertical, 10)
-                }
-                .frame(height: 150)
-                .padding(.horizontal, 20)
+                PlaceValueCard(question: q)
+                    .padding(.horizontal, 20)
 
                 // Explanation strip
                 if showExplanation {
@@ -157,6 +134,113 @@ struct SessionView: View {
     }
 }
 
+// MARK: - Place Value Card
+
+struct PlaceValueCard: View {
+    let question: Question
+
+    private var aTens: Int { question.a / 10 }
+    private var aOnes: Int { question.a % 10 }
+    private var bTens: Int { question.b / 10 }
+    private var bOnes: Int { question.b % 10 }
+
+    var body: some View {
+        ZStack {
+            CardBackground()
+
+            VStack(spacing: 10) {
+                // Leaf accents
+                HStack {
+                    Text("🌿").font(.system(size: 22)).opacity(0.25)
+                    Spacer()
+                    Text("🌿").font(.system(size: 22)).opacity(0.2).scaleEffect(x: -1)
+                }
+
+                // Column headers: T  O
+                HStack(spacing: 0) {
+                    // Spacer for the +/= symbol column
+                    Color.clear.frame(width: 36)
+
+                    HStack(spacing: 8) {
+                        Text("T")
+                            .frame(width: 54)
+                            .font(.system(size: 12, weight: .bold))
+                            .foregroundColor(Jungle.textMuted)
+                            .kerning(1.0)
+
+                        Text("O")
+                            .frame(width: 54)
+                            .font(.system(size: 12, weight: .bold))
+                            .foregroundColor(Jungle.textMuted)
+                            .kerning(1.0)
+                    }
+                }
+
+                // First number row
+                numberRow(symbol: "", tens: aTens, ones: aOnes)
+
+                // Second number row with +
+                numberRow(symbol: "+", tens: bTens, ones: bOnes)
+
+                // Divider
+                HStack(spacing: 0) {
+                    Text("=")
+                        .frame(width: 36)
+                        .font(.system(size: 16, weight: .bold))
+                        .foregroundColor(Jungle.textDim)
+
+                    Rectangle()
+                        .fill(Jungle.borderLight)
+                        .frame(height: 2)
+                        .frame(width: 116)
+                        .cornerRadius(99)
+                }
+
+                Text("What is the answer?")
+                    .font(.system(size: 12))
+                    .foregroundColor(Jungle.textMuted)
+            }
+            .padding(.horizontal, 16)
+            .padding(.vertical, 12)
+        }
+    }
+
+    @ViewBuilder
+    private func numberRow(symbol: String, tens: Int, ones: Int) -> some View {
+        HStack(spacing: 0) {
+            // Symbol column (+, or blank)
+            Text(symbol)
+                .frame(width: 36)
+                .font(.custom("AvenirNext-Heavy", size: 44))
+                .foregroundColor(Jungle.textMuted)
+                .multilineTextAlignment(.center)
+
+            HStack(spacing: 8) {
+                digitBox(value: tens)
+                digitBox(value: ones)
+            }
+        }
+    }
+
+    @ViewBuilder
+    private func digitBox(value: Int) -> some View {
+        Text("\(value)")
+            .font(.custom("AvenirNext-Heavy", size: 88))
+            .foregroundColor(Jungle.text)
+            .frame(width: 100, height: 100)
+            .background(
+                RoundedRectangle(cornerRadius: 10)
+                    .fill(Jungle.bg)
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 10)
+                            .stroke(Jungle.borderLight, lineWidth: 1.5)
+                    )
+            )
+    }
+}
+
+// MARK: - Answer Button
+
 enum AnswerButtonState { case idle, correct, wrong, dimmed }
 
 struct AnswerButton: View {
@@ -213,3 +297,4 @@ struct AnswerButton: View {
         .disabled(state != .idle)
     }
 }
+
